@@ -655,3 +655,28 @@
         requestAnimationFrame(draw);
     })();
     </script>
+
+<!-- New Year 2027 theme: delete this block after 15 January -->
+<style>
+.gi-hero .gi-btn--gold,.gi-final-cta .gi-btn--gold{background-image:linear-gradient(110deg,transparent 40%,rgba(255,255,255,.75) 50%,transparent 60%)!important;background-size:250% 100%!important;animation:giShine 3.5s linear infinite}
+@keyframes giShine{0%{background-position:150% 0}45%,100%{background-position:-50% 0}}
+@media(prefers-reduced-motion:reduce){.gi-btn--gold{animation:none!important;background-image:none!important}}
+.gi-hero .gi-ny-word{display:inline-block;transition:opacity .3s,transform .3s}
+.gi-hero .gi-ny-word.is-out{opacity:0!important;transform:translateY(-10px)}
+</style>
+<script>
+(function () {
+    var words = document.querySelectorAll('#home-hero-title .gi-hero__title-line--last .gi-hero__title-word');
+    var el = words[words.length - 1];
+    if (!el || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var list = ['Opportunities.', 'Job.', 'Team.', 'Goals.'], i = 0, box = document.createElement('span');
+    box.className = 'gi-ny-word';
+    box.textContent = list[0];
+    el.textContent = '';
+    el.appendChild(box);
+    setInterval(function () {
+        box.classList.add('is-out');
+        setTimeout(function () { box.textContent = list[i = (i + 1) % list.length]; box.classList.remove('is-out'); }, 300);
+    }, 2600);
+})();
+</script>

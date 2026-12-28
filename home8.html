@@ -718,10 +718,8 @@
                     <div class="badge-corporate">
                         <i class="fa-solid fa-sparkles"></i> Strategic Manpower &amp; Staffing Solutions
                     </div>
-                    <h1 class="faq-title" id="faq-title">Frequently Asked <span class="title-highlight">Questions</span></h1>
-                    <p class="faq-subtitle">
-                        Explore Growth India's interactive doubt-solver. Watch our strategic recruitment experts clarify client and candidate queries in real time.
-                    </p>
+                    <h1 class="faq-title" id="faq-title">New Year, <span class="title-highlight">New Questions?</span></h1>
+                    <p class="faq-subtitle">Get quick answers to common questions from employers and job seekers.</p>
                 </header>
 
                 <!-- MAIN INTERACTIVE 2-PERSON DIALOGUE STAGE -->
@@ -741,7 +739,7 @@
                             <div class="bubble-header">
                                 <div class="bubble-tag" id="bubble-speaker-tag">
                                     <i class="fa-solid fa-circle-question"></i>
-                                    <span>Client Doubt</span>
+                                    <span>Your Question</span>
                                 </div>
                                 <div class="bubble-step-info" id="bubble-step-counter">
                                     Question 1 of 5
@@ -778,7 +776,7 @@
                             <div class="character-badge">
                                 <span class="badge-role">Client / Inquirer</span>
                                 <span class="badge-state" id="person-1-status-badge">
-                                    <i class="fa-solid fa-comment-dots"></i> Asking Doubt
+                                    <i class="fa-solid fa-comment-dots"></i> Asking
                                 </span>
                             </div>
                         </div>
@@ -837,16 +835,16 @@
                     a: "<p>Depending on the role and location, verified staff can typically be deployed within <strong>24–72 hours</strong>.</p><p>📞 Call Us: <a href=\"tel:+911142808403\" class=\"accordion-phone-link\">+91-1142808403</a></p>"
                 },
                 {
-                    q: "What types of Staffing Solutions does Growth India offer?",
-                    a: "<p>We offer a full suite of recruitment and staffing solutions, including specialized professional recruitment and potential <strong>RPO (Recruitment Process Outsourcing)</strong> services. Our goal is to be a one-stop center for all your hiring needs, ensuring we find the right cultural and technical fit.</p>"
+                    q: "What types of staffing solutions does Growth India offer?",
+                    a: "<p>We offer a full suite of recruitment and staffing solutions, including specialised professional recruitment and potential <strong>RPO (Recruitment Process Outsourcing)</strong> services. Our goal is to be a one-stop centre for all your hiring needs, ensuring we find the right cultural and technical fit.</p>"
                 },
                 {
-                    q: "Which industries and roles do you specialize in placing?",
-                    a: "<p>Growth India specializes in placing talent across numerous key sectors. While we cover a wide range, our focus is on sourcing talent that drives efficiency and profitability, from specialized executives to operational staff in various industries (as detailed on our industry pages).</p>"
+                    q: "Which industries and roles do you specialise in placing?",
+                    a: "<p>Growth India specialises in placing talent across numerous key sectors. While we cover a wide range, our focus is on sourcing talent that drives efficiency and profitability, from specialised executives to operational staff in various industries (as detailed on our industry pages).</p>"
                 },
                 {
                     q: "How do I apply for jobs online through Growth India?",
-                    a: "<p>Applying is simple and entirely online. First, create your free candidate profile and upload your latest resume. You can browse active vacancies by industry, role, or city (such as Delhi, Mumbai, or Bangalore). Once you find a matching role, click <strong>“Apply Now”</strong> to submit your profile directly to the hiring HR manager.</p>"
+                    a: "<p>Applying is simple and entirely online. First, create your free candidate profile and upload your latest resume. You can browse active vacancies by industry, role, or city (such as Delhi, Mumbai, or Bengaluru). Once you find a matching role, click <strong>“Apply Now”</strong> to submit your profile directly to the hiring manager.</p>"
                 },
                 {
                     q: "Are there any fees for candidates to find a job on this portal?",
@@ -925,7 +923,7 @@
                         bubble.className = 'shifting-speech-bubble state-question';
                         pointerStroke.setAttribute('stroke', '#f59e0b');
 
-                        speakerTag.innerHTML = '<i class="fa-solid fa-circle-question"></i> <span>Client Doubt</span>';
+                        speakerTag.innerHTML = '<i class="fa-solid fa-circle-question"></i> <span>Your Question</span>';
                         stepCounter.textContent = 'Question ' + (currentIndex + 1) + ' of ' + faqData.length;
                         messageText.innerHTML = currentItem.q;
                         nextBtnText.textContent = 'Next: See Answer';
@@ -934,7 +932,7 @@
                         person1Zone.className = 'character-zone zone-questioner active-speaker';
                         person2Zone.className = 'character-zone zone-answerer listening-listener';
 
-                        person1Status.innerHTML = '<i class="fa-solid fa-comment-dots"></i> Asking Doubt';
+                        person1Status.innerHTML = '<i class="fa-solid fa-comment-dots"></i> Asking';
                         person2Status.innerHTML = '<i class="fa-solid fa-ear-listen"></i> Listening';
 
                         commDirection.innerHTML = 
@@ -1015,3 +1013,11 @@
 
         })();
     </script>
+
+<!-- New Year 2027 theme: delete this block after 15 January -->
+<style>
+.gi-faq{background:linear-gradient(180deg,#fff6dd,#fff 35%,#eefaf6)!important}
+.gi-faq .faq-title .title-highlight{color:#b47d12!important;-webkit-text-fill-color:#b47d12!important;background:none!important}
+.gi-faq .shifting-speech-bubble{border:3px solid #e5a93b!important}
+.gi-faq .accordion-item[open]{border-color:#e5a93b!important}
+</style>

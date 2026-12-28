@@ -234,3 +234,13 @@
     tick();
 })();
 </script>
+
+<!-- New Year 2027 theme: delete this block after 15 January -->
+<style>
+.gi-hero .gi-btn--gold,.gi-final-cta .gi-btn--gold{background-image:linear-gradient(110deg,transparent 40%,rgba(255,255,255,.75) 50%,transparent 60%)!important;background-size:250% 100%!important;animation:giShine 3.5s linear infinite}
+@keyframes giShine{0%{background-position:150% 0}45%,100%{background-position:-50% 0}}
+@media(prefers-reduced-motion:reduce){.gi-btn--gold{animation:none!important;background-image:none!important}}
+.gi-final-cta.gi-ny::before{content:"";position:absolute;inset:-30%;pointer-events:none;background:radial-gradient(ellipse 35% 30% at 30% 72%,rgba(31,181,156,.55),transparent 70%),radial-gradient(ellipse 30% 28% at 70% 28%,rgba(229,169,59,.4),transparent 70%);animation:giAurora 9s ease-in-out infinite alternate}
+@keyframes giAurora{to{transform:translate(12%,-6%) scale(1.1)}}
+@media(prefers-reduced-motion:reduce){.gi-final-cta.gi-ny::before{animation:none}}
+</style>
